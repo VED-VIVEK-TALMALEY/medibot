@@ -1,0 +1,13 @@
+{
+  "model_path": "trained_prescription_model.keras",
+  "training_date": "2025-10-24T00:36:13.858250",
+  "dataset_size": 129,
+  "augmented_size": 259,
+  "epochs": 50,
+  "batch_size": 16,
+  "test_accuracy": 0.8653846153846154,
+  "label_encoder_classes": [
+    "handwritten",
+    "typed"
+  ]
+}
